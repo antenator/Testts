@@ -1,0 +1,20 @@
+{
+  "name": "templatebot",
+  "version": "2.0.0",
+  "description": "TemplateBot is a simple Discord bot template to help get started with bot development.",
+  "readme": "README.md",
+  "author": "Thomas <thomas@otter.pizza>",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ThomasShaped/TemplateBot"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "discord.js": "^11.4.2",
+    "express": "^4.17.1"
+  },
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  }
+}
